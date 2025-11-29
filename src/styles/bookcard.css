@@ -1,0 +1,11 @@
+/* src/styles/bookcard.css */
+.book-card{
+  background:white;
+  border-radius:10px;
+  box-shadow:0 6px 14px rgba(20,20,20,0.06);
+  padding:12px;
+}
+.book-title{margin:0 0 6px; font-size:1.05rem}
+.book-meta{color:#666; font-size:0.9rem; margin:0 0 8px}
+.book-desc{font-size:0.95rem; color:#333; margin:8px 0}
+.book-actions{display:flex; gap:8px; margin-top:10px}

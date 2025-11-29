@@ -1,0 +1,23 @@
+/* src/styles/bookform.css */
+.book-form{
+  background:white;
+  padding:16px;
+  border-radius:10px;
+  max-width:700px;
+  box-shadow:0 6px 14px rgba(20,20,20,0.06);
+}
+.book-form label{
+  display:block;
+  margin-bottom:10px;
+  font-size:0.95rem;
+}
+.book-form input,
+.book-form textarea{
+  width:100%;
+  padding:8px;
+  margin-top:6px;
+  border:1px solid #ddd;
+  border-radius:6px;
+}
+.book-form textarea{min-height:100px; resize:vertical}
+.form-actions{margin-top:12px}
